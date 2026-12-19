@@ -6,7 +6,7 @@ Native ESM collection of SVG city flags and city metadata for Bryansk Oblast, Ru
 
 The [city list](https://ru.wikipedia.org/wiki/Города_Брянской_области) covers 16 cities. The package includes 12 city and municipal flags. Townships and villages are excluded.
 
-Some entries represent the surrounding municipality. See the [source records](assets/sources.json) and [comparison gallery](gallery/index.html) for scope and provenance. Reconstructions may differ in detail.
+Some entries represent the surrounding municipality. See the [source records](assets/sources.json) for scope and provenance. Reconstructions may differ in detail.
 
 No verified city flag is included for Zlynka, Pochep, Sevsk, Trubchevsk.
 
@@ -16,7 +16,7 @@ Files live at `assets/<slug>/index.svg`, and the build copies them to `dist/flag
 
 Zhukovka and Starodub use municipal flags. The flag bearing the words “Севск 1146 г.” could not be verified. District sources for the four omitted cities are recorded separately.
 
-Originals and review images are stored alongside each SVG in the repository. Small raster images were enlarged individually with ImageGen. Native SVG sources have PNG renders. Working images and the gallery are excluded from the npm package.
+Originals and review images are stored alongside each SVG in the repository. Small raster images were enlarged individually with ImageGen. Native SVG sources have PNG renders. Working images are excluded from the npm package.
 
 ## Preview
 
