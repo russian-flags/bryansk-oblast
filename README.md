@@ -6,7 +6,7 @@ ESM-коллекция SVG-флагов городов Брянской обла
 
 В [списке городов](https://ru.wikipedia.org/wiki/Города_Брянской_области) Брянской области 16 городов. В пакет вошли 12 флагов городов и муниципальных образований. Посёлки и сёла исключены.
 
-Для части городов указан флаг округа или района. Статус и источники приведены в [реестре](assets/sources.json). Реконструкции могут отличаться от оригиналов в деталях.
+Для части городов указан флаг округа или района. Реконструкции могут отличаться от оригиналов в деталях.
 
 Без подтверждённого отдельного флага в пакете остались Злынка, Почеп, Севск, Трубчевск.
 
@@ -14,26 +14,26 @@ ESM-коллекция SVG-флагов городов Брянской обла
 
 ## Состав коллекции
 
-Жуковка и Стародуб представлены флагами муниципальных округов. В Севске не удалось подтвердить флаг с надписью «Севск 1146 г.». Для четырёх пропущенных городов в реестре сохранены ссылки на районные символы.
+Жуковка и Стародуб представлены флагами муниципальных округов. В Севске не удалось подтвердить флаг с надписью «Севск 1146 г.». Для четырёх городов удалось подтвердить только районные флаги — [Злынка](https://www.vexillographia.ru/russia/subjects/towns/zlynka1.htm), [Почеп](https://www.vexillographia.ru/russia/subjects/towns/pochep.htm), [Севск](https://www.vexillographia.ru/russia/subjects/towns/sevsk1.htm), [Трубчевск](https://www.vexillographia.ru/russia/subjects/towns/trubchev.htm).
 
-Итоговые флаги хранятся в `assets/<slug>/index.svg`. Ссылки на источники и этапы обработки указаны в [реестре](assets/sources.json).
+Названия городов в таблице превью ведут к источникам флагов. Подписи для атрибута `alt` хранятся в поле `flagAlt` в [`src/settlements.ts`](./src/settlements.ts).
 
 ## Превью
 
 | Город | Флаг | slug |
 | --- | --- | --- |
-| Брянск | <img src="./assets/bryansk/index.svg" width="120" alt="Брянск"> | `bryansk` |
-| Дятьково | <img src="./assets/dyatkovo/index.svg" width="120" alt="Дятьково"> | `dyatkovo` |
-| Жуковка | <img src="./assets/zhukovka/index.svg" width="120" alt="Жуковка"> | `zhukovka` |
-| Карачев | <img src="./assets/karachev/index.svg" width="120" alt="Карачев"> | `karachev` |
-| Клинцы | <img src="./assets/klintsy/index.svg" width="120" alt="Клинцы"> | `klintsy` |
-| Мглин | <img src="./assets/mglin/index.svg" width="120" alt="Мглин"> | `mglin` |
-| Новозыбков | <img src="./assets/novozybkov/index.svg" width="120" alt="Новозыбков"> | `novozybkov` |
-| Сельцо | <img src="./assets/seltso/index.svg" width="120" alt="Сельцо"> | `seltso` |
-| Стародуб | <img src="./assets/starodub/index.svg" width="120" alt="Стародуб"> | `starodub` |
-| Сураж | <img src="./assets/surazh/index.svg" width="120" alt="Сураж"> | `surazh` |
-| Унеча | <img src="./assets/unecha/index.svg" width="120" alt="Унеча"> | `unecha` |
-| Фокино | <img src="./assets/fokino/index.svg" width="120" alt="Фокино"> | `fokino` |
+| [Брянск](<https://commons.wikimedia.org/wiki/File:Flag_of_Bryansk.png>) | <img src="./assets/bryansk/index.svg" width="120" alt="Брянск"> | `bryansk` |
+| [Дятьково](<https://commons.wikimedia.org/wiki/File:Flag_of_the_city_of_Dyatkovo,_2020.gif>) | <img src="./assets/dyatkovo/index.svg" width="120" alt="Дятьково"> | `dyatkovo` |
+| [Жуковка](<https://www.vexillographia.ru/russia/subjects/towns/zhukovka1.htm>) | <img src="./assets/zhukovka/index.svg" width="120" alt="Жуковка"> | `zhukovka` |
+| [Карачев](<https://commons.wikimedia.org/wiki/File:Флаг_города_Карачев.png>) | <img src="./assets/karachev/index.svg" width="120" alt="Карачев"> | `karachev` |
+| [Клинцы](<https://commons.wikimedia.org/wiki/File:Флаг_города_Клинцы.jpg>) | <img src="./assets/klintsy/index.svg" width="120" alt="Клинцы"> | `klintsy` |
+| [Мглин](<https://commons.wikimedia.org/wiki/File:Флаг_города_Мглина.jpg>) | <img src="./assets/mglin/index.svg" width="120" alt="Мглин"> | `mglin` |
+| [Новозыбков](<https://commons.wikimedia.org/wiki/File:Flag_of_Novozybkov_(Bryansk_oblast).png>) | <img src="./assets/novozybkov/index.svg" width="120" alt="Новозыбков"> | `novozybkov` |
+| [Сельцо](<https://commons.wikimedia.org/wiki/File:Флаг_города_Сельцо_Брянской_области.png>) | <img src="./assets/seltso/index.svg" width="120" alt="Сельцо"> | `seltso` |
+| [Стародуб](<https://commons.wikimedia.org/wiki/File:Flag_of_Starodub.png>) | <img src="./assets/starodub/index.svg" width="120" alt="Стародуб"> | `starodub` |
+| [Сураж](<https://commons.wikimedia.org/wiki/File:Флаг_города_Сураж_Брянской_области.png>) | <img src="./assets/surazh/index.svg" width="120" alt="Сураж"> | `surazh` |
+| [Унеча](<https://commons.wikimedia.org/wiki/File:Флаг_города_Унеча.png>) | <img src="./assets/unecha/index.svg" width="120" alt="Унеча"> | `unecha` |
+| [Фокино](<https://commons.wikimedia.org/wiki/File:Flag_of_Fokino_(Bryansk_Oblast).png>) | <img src="./assets/fokino/index.svg" width="120" alt="Фокино"> | `fokino` |
 
 ## Возможности
 
@@ -68,6 +68,7 @@ console.log(settlements[0]);
 //   "code": "BRYANSK",
 //   "nameRu": "Брянск",
 //   "nameEn": "Bryansk",
+//   "flagAlt": "Флаг: Город Брянск",
 //   "aliases": [
 //     "Briansk"
 //   ]
@@ -163,7 +164,7 @@ button.addEventListener("pointerenter", () => {
 
 | Экспорт | Описание |
 | --- | --- |
-| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, aliases }`. |
+| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, flagAlt, aliases }`. |
 | `settlementSlugs` | Массив всех доступных slug. |
 | `normalizeSettlementInput(input)` | Нормализует пользовательский ввод перед поиском. |
 | `resolveSettlementSlug(input)` | Возвращает slug по slug, коду, названию или alias. |
