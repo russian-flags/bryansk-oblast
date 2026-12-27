@@ -143,8 +143,8 @@ tbody tr:last-child td {
 
 .flag-frame {
   padding: 0;
-  width: 142px;
-  height: 92px;
+  width: 140px;
+  height: 94px;
   margin: 0 auto;
   border: 1px solid var(--line);
   border-radius: 6px;

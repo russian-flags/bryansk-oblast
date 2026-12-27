@@ -20,20 +20,20 @@ ESM-коллекция SVG-флагов городов Брянской обла
 
 ## Превью
 
-| Город | Флаг | slug |
-| --- | --- | --- |
-| [Брянск](<https://commons.wikimedia.org/wiki/File:Flag_of_Bryansk.png>) | <img src="./assets/bryansk/index.svg" width="120" alt="Брянск"> | `bryansk` |
-| [Дятьково](<https://commons.wikimedia.org/wiki/File:Flag_of_the_city_of_Dyatkovo,_2020.gif>) | <img src="./assets/dyatkovo/index.svg" width="120" alt="Дятьково"> | `dyatkovo` |
-| [Жуковка](<https://www.vexillographia.ru/russia/subjects/towns/zhukovka1.htm>) | <img src="./assets/zhukovka/index.svg" width="120" alt="Жуковка"> | `zhukovka` |
-| [Карачев](<https://commons.wikimedia.org/wiki/File:Флаг_города_Карачев.png>) | <img src="./assets/karachev/index.svg" width="120" alt="Карачев"> | `karachev` |
-| [Клинцы](<https://commons.wikimedia.org/wiki/File:Флаг_города_Клинцы.jpg>) | <img src="./assets/klintsy/index.svg" width="120" alt="Клинцы"> | `klintsy` |
-| [Мглин](<https://commons.wikimedia.org/wiki/File:Флаг_города_Мглина.jpg>) | <img src="./assets/mglin/index.svg" width="120" alt="Мглин"> | `mglin` |
-| [Новозыбков](<https://commons.wikimedia.org/wiki/File:Flag_of_Novozybkov_(Bryansk_oblast).png>) | <img src="./assets/novozybkov/index.svg" width="120" alt="Новозыбков"> | `novozybkov` |
-| [Сельцо](<https://commons.wikimedia.org/wiki/File:Флаг_города_Сельцо_Брянской_области.png>) | <img src="./assets/seltso/index.svg" width="120" alt="Сельцо"> | `seltso` |
-| [Стародуб](<https://commons.wikimedia.org/wiki/File:Flag_of_Starodub.png>) | <img src="./assets/starodub/index.svg" width="120" alt="Стародуб"> | `starodub` |
-| [Сураж](<https://commons.wikimedia.org/wiki/File:Флаг_города_Сураж_Брянской_области.png>) | <img src="./assets/surazh/index.svg" width="120" alt="Сураж"> | `surazh` |
-| [Унеча](<https://commons.wikimedia.org/wiki/File:Флаг_города_Унеча.png>) | <img src="./assets/unecha/index.svg" width="120" alt="Унеча"> | `unecha` |
-| [Фокино](<https://commons.wikimedia.org/wiki/File:Flag_of_Fokino_(Bryansk_Oblast).png>) | <img src="./assets/fokino/index.svg" width="120" alt="Фокино"> | `fokino` |
+| Город | Флаг | Размер | slug |
+| --- | --- | ---: | --- |
+| [Брянск](<https://commons.wikimedia.org/wiki/File:Flag_of_Bryansk.png>) | <img src="./assets/bryansk/index.svg" width="120" alt="Брянск"> | 2,91 Кбайт | `bryansk` |
+| [Дятьково](<https://commons.wikimedia.org/wiki/File:Flag_of_the_city_of_Dyatkovo,_2020.gif>) | <img src="./assets/dyatkovo/index.svg" width="120" alt="Дятьково"> | 910 байт | `dyatkovo` |
+| [Жуковка](<https://www.vexillographia.ru/russia/subjects/towns/zhukovka1.htm>) | <img src="./assets/zhukovka/index.svg" width="120" alt="Жуковка"> | 4,41 Кбайт | `zhukovka` |
+| [Карачев](<https://commons.wikimedia.org/wiki/File:Флаг_города_Карачев.png>) | <img src="./assets/karachev/index.svg" width="120" alt="Карачев"> | 5,71 Кбайт | `karachev` |
+| [Клинцы](<https://commons.wikimedia.org/wiki/File:Флаг_города_Клинцы.jpg>) | <img src="./assets/klintsy/index.svg" width="120" alt="Клинцы"> | 2,13 Кбайт | `klintsy` |
+| [Мглин](<https://commons.wikimedia.org/wiki/File:Флаг_города_Мглина.jpg>) | <img src="./assets/mglin/index.svg" width="120" alt="Мглин"> | 1,15 Кбайт | `mglin` |
+| [Новозыбков](<https://commons.wikimedia.org/wiki/File:Flag_of_Novozybkov_(Bryansk_oblast).png>) | <img src="./assets/novozybkov/index.svg" width="120" alt="Новозыбков"> | 5,90 Кбайт | `novozybkov` |
+| [Сельцо](<https://commons.wikimedia.org/wiki/File:Флаг_города_Сельцо_Брянской_области.png>) | <img src="./assets/seltso/index.svg" width="120" alt="Сельцо"> | 4,11 Кбайт | `seltso` |
+| [Стародуб](<https://commons.wikimedia.org/wiki/File:Flag_of_Starodub.png>) | <img src="./assets/starodub/index.svg" width="120" alt="Стародуб"> | 2,34 Кбайт | `starodub` |
+| [Сураж](<https://commons.wikimedia.org/wiki/File:Флаг_города_Сураж_Брянской_области.png>) | <img src="./assets/surazh/index.svg" width="120" alt="Сураж"> | 4,50 Кбайт | `surazh` |
+| [Унеча](<https://commons.wikimedia.org/wiki/File:Флаг_города_Унеча.png>) | <img src="./assets/unecha/index.svg" width="120" alt="Унеча"> | 1,46 Кбайт | `unecha` |
+| [Фокино](<https://commons.wikimedia.org/wiki/File:Flag_of_Fokino_(Bryansk_Oblast).png>) | <img src="./assets/fokino/index.svg" width="120" alt="Фокино"> | 4,59 Кбайт | `fokino` |
 
 ## Возможности
 

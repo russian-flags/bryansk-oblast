@@ -20,20 +20,20 @@ The city names in the preview link to the flag sources. The default image descri
 
 ## Preview
 
-| City | Flag | slug |
-| --- | --- | --- |
-| [Bryansk](<https://commons.wikimedia.org/wiki/File:Flag_of_Bryansk.png>) | <img src="./assets/bryansk/index.svg" width="120" alt="Bryansk"> | `bryansk` |
-| [Dyatkovo](<https://commons.wikimedia.org/wiki/File:Flag_of_the_city_of_Dyatkovo,_2020.gif>) | <img src="./assets/dyatkovo/index.svg" width="120" alt="Dyatkovo"> | `dyatkovo` |
-| [Zhukovka](<https://www.vexillographia.ru/russia/subjects/towns/zhukovka1.htm>) | <img src="./assets/zhukovka/index.svg" width="120" alt="Zhukovka"> | `zhukovka` |
-| [Karachev](<https://commons.wikimedia.org/wiki/File:Флаг_города_Карачев.png>) | <img src="./assets/karachev/index.svg" width="120" alt="Karachev"> | `karachev` |
-| [Klintsy](<https://commons.wikimedia.org/wiki/File:Флаг_города_Клинцы.jpg>) | <img src="./assets/klintsy/index.svg" width="120" alt="Klintsy"> | `klintsy` |
-| [Mglin](<https://commons.wikimedia.org/wiki/File:Флаг_города_Мглина.jpg>) | <img src="./assets/mglin/index.svg" width="120" alt="Mglin"> | `mglin` |
-| [Novozybkov](<https://commons.wikimedia.org/wiki/File:Flag_of_Novozybkov_(Bryansk_oblast).png>) | <img src="./assets/novozybkov/index.svg" width="120" alt="Novozybkov"> | `novozybkov` |
-| [Seltso](<https://commons.wikimedia.org/wiki/File:Флаг_города_Сельцо_Брянской_области.png>) | <img src="./assets/seltso/index.svg" width="120" alt="Seltso"> | `seltso` |
-| [Starodub](<https://commons.wikimedia.org/wiki/File:Flag_of_Starodub.png>) | <img src="./assets/starodub/index.svg" width="120" alt="Starodub"> | `starodub` |
-| [Surazh](<https://commons.wikimedia.org/wiki/File:Флаг_города_Сураж_Брянской_области.png>) | <img src="./assets/surazh/index.svg" width="120" alt="Surazh"> | `surazh` |
-| [Unecha](<https://commons.wikimedia.org/wiki/File:Флаг_города_Унеча.png>) | <img src="./assets/unecha/index.svg" width="120" alt="Unecha"> | `unecha` |
-| [Fokino](<https://commons.wikimedia.org/wiki/File:Flag_of_Fokino_(Bryansk_Oblast).png>) | <img src="./assets/fokino/index.svg" width="120" alt="Fokino"> | `fokino` |
+| City | Flag | Size | slug |
+| --- | --- | ---: | --- |
+| [Bryansk](<https://commons.wikimedia.org/wiki/File:Flag_of_Bryansk.png>) | <img src="./assets/bryansk/index.svg" width="120" alt="Bryansk"> | 2.91 KB | `bryansk` |
+| [Dyatkovo](<https://commons.wikimedia.org/wiki/File:Flag_of_the_city_of_Dyatkovo,_2020.gif>) | <img src="./assets/dyatkovo/index.svg" width="120" alt="Dyatkovo"> | 910 bytes | `dyatkovo` |
+| [Zhukovka](<https://www.vexillographia.ru/russia/subjects/towns/zhukovka1.htm>) | <img src="./assets/zhukovka/index.svg" width="120" alt="Zhukovka"> | 4.41 KB | `zhukovka` |
+| [Karachev](<https://commons.wikimedia.org/wiki/File:Флаг_города_Карачев.png>) | <img src="./assets/karachev/index.svg" width="120" alt="Karachev"> | 5.71 KB | `karachev` |
+| [Klintsy](<https://commons.wikimedia.org/wiki/File:Флаг_города_Клинцы.jpg>) | <img src="./assets/klintsy/index.svg" width="120" alt="Klintsy"> | 2.13 KB | `klintsy` |
+| [Mglin](<https://commons.wikimedia.org/wiki/File:Флаг_города_Мглина.jpg>) | <img src="./assets/mglin/index.svg" width="120" alt="Mglin"> | 1.15 KB | `mglin` |
+| [Novozybkov](<https://commons.wikimedia.org/wiki/File:Flag_of_Novozybkov_(Bryansk_oblast).png>) | <img src="./assets/novozybkov/index.svg" width="120" alt="Novozybkov"> | 5.90 KB | `novozybkov` |
+| [Seltso](<https://commons.wikimedia.org/wiki/File:Флаг_города_Сельцо_Брянской_области.png>) | <img src="./assets/seltso/index.svg" width="120" alt="Seltso"> | 4.11 KB | `seltso` |
+| [Starodub](<https://commons.wikimedia.org/wiki/File:Flag_of_Starodub.png>) | <img src="./assets/starodub/index.svg" width="120" alt="Starodub"> | 2.34 KB | `starodub` |
+| [Surazh](<https://commons.wikimedia.org/wiki/File:Флаг_города_Сураж_Брянской_области.png>) | <img src="./assets/surazh/index.svg" width="120" alt="Surazh"> | 4.50 KB | `surazh` |
+| [Unecha](<https://commons.wikimedia.org/wiki/File:Флаг_города_Унеча.png>) | <img src="./assets/unecha/index.svg" width="120" alt="Unecha"> | 1.46 KB | `unecha` |
+| [Fokino](<https://commons.wikimedia.org/wiki/File:Flag_of_Fokino_(Bryansk_Oblast).png>) | <img src="./assets/fokino/index.svg" width="120" alt="Fokino"> | 4.59 KB | `fokino` |
 
 ## Features
 
